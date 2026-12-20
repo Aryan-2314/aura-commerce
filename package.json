@@ -1,6 +1,8 @@
 {
   "name": "aura-commerce",
   "version": "1.0.0",
+  "author": "Aryan Sharma <aryansharma2312004@gmail.com>",
+  "license": "MIT",
   "main": "index.ts",
   "dependencies": {
     "expo": "~57.0.21",
